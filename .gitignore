@@ -1,0 +1,21 @@
+# Credenciales — NUNCA subir
+.env
+config.ini
+secrets.json
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
